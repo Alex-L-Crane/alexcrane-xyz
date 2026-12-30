@@ -39,7 +39,9 @@ const goOlder = () => { if (page.value < totalPages.value) page.value++ }
     <div class="flex flex-col lg:flex-row px-2 sm:px-4 md:px-8 pb-4 relative snap-start z-0">
       <div class="lg:w-1/4 pt-8 lg:pt-24 lg:pr-16 text-left lg:text-right mb-8 lg:mb-0">
         <div v-if="masthead">
-          <h2 v-if="masthead.variant === 'creed'" class="lg:-rotate-90 neogeo text-3xl/[1.1] lg:text-5xl/[1.1] mb-8 lg:mb-24">
+          <h2 v-if="masthead.variant === 'creed'"
+              class="lg:[writing-mode:vertical-rl] lg:rotate-180 lg:text-left
+              neogeo text-3xl/[1.1] lg:text-5xl/[1.1] mb-8 lg:mb-24 whitespace-nowrap">
             <template v-for="(line, i) in masthead.lines" :key="i">{{ line }}<br v-if="i < masthead.lines.length - 1" /></template>
           </h2>
           <p v-else class="alaska text-black text-xl lg:text-3xl mb-8 lg:mb-24">
