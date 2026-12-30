@@ -3,8 +3,7 @@ import FeedPage from '@/views/FeedPage.vue'
 import { drumVideos } from '@/content/videos.js'
 
 const masthead = {
-  variant: 'creed',
-  lines: ['Methodical', 'Non-Utilitarianism'],
+  lines: ['Methodical', 'non-utilitarianism'],
 }
 
 const filters = ['Solo', 'Logik Rift', 'TCA']
