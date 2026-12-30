@@ -37,8 +37,8 @@ const goOlder = () => { if (page.value < totalPages.value) page.value++ }
 <template>
   <main class="atacamamedium bg-stock-paper text-black pt-14 lg:pt-20">
     <div class="flex flex-col lg:flex-row px-2 sm:px-4 md:px-8 pb-4 relative snap-start z-0">
-      <div class="lg:w-1/4 pt-8 lg:pt-24 lg:pr-16 text-left lg:text-right mb-8 lg:mb-0">
-        <div v-if="masthead">
+      <div class="lg:w-1/4 pt-8 lg:pt-24 lg:pr-16 text-left lg:text-right mb-8 lg:mb-16">
+        <div v-if="masthead" class="lg:sticky lg:top-28">
           <h2 v-if="masthead.variant === 'creed'"
               class="lg:[writing-mode:vertical-rl] lg:rotate-180 lg:text-left
               neogeo text-3xl/[1.1] lg:text-5xl/[1.1] mb-8 lg:mb-24 whitespace-nowrap">
