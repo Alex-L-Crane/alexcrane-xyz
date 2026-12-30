@@ -3,6 +3,7 @@ import FeedPage from '@/views/FeedPage.vue'
 import { drumVideos } from '@/content/videos.js'
 
 const masthead = {
+  variant: 'creed',
   lines: ['Methodical', 'non-utilitarianism'],
 }
 
